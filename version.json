@@ -1,0 +1,12 @@
+{
+  "version_code": 204,
+  "version_name": "1.0.4",
+  "min_supported_version_code": 1,
+  "changelog": [
+    "TrungAI Remote: thêm chế độ proxy tới app host, giao diện chat/dự án/cài đặt dùng chung cho web và APK Remote (Host Control).",
+    "Đồng bộ lại trạng thái khi kết nối lại, ghim chat và lưu biên nhận chống gửi trùng trên host.",
+    "Cập nhật trong app, báo lỗi và góp ý trỏ về đúng hệ thống phát hành TrungAI.",
+    "Remote có thêm audit log cho ghép nối/đăng nhập/revoke/thao tác host; tài liệu bổ sung giới hạn Host Control và quy trình phát hành bản ổn định."
+  ],
+  "is_critical": false
+}
