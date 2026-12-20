@@ -1,11 +1,14 @@
 {
-  "version_code": 202,
-  "version_name": "1.0.2",
+  "version_code": 209,
+  "version_name": "1.0.8",
   "min_supported_version_code": 1,
   "changelog": [
-    "Remote tiện hơn: mã QR ghép nối tới điện thoại điều khiển, nút bật/tắt Remote nhanh trên widget màn hình chính và Quick Settings, thông báo (ntfy/webhook) khi agent cần duyệt hoặc vừa xong việc.",
-    "Sửa lỗi thiết lập môi trường Linux không chạy được: đổi tên gói (package) sang ai.trungai (đúng 10 ký tự cho cơ chế Termux relocation). Cần gỡ bản cũ và cài lại từ đầu.",
-    "TrungAI Remote: điều khiển TrungAI từ điện thoại khác qua trình duyệt, kết nối bằng Cloudflare Tunnel (cloudflared)."
+    "Thống nhất 100% dữ liệu & tác vụ trên Android Host: tắt engine standalone ở chế độ Host Control, sửa lỗi Origin khi đăng nhập mật khẩu và sửa xanh CI web package.",
+    "App Remote Controller có màn hình Chat Detail Jetpack Compose Native hoàn toàn (không còn mở WebView cho chat): Markdown, khối code có nút sao chép, khung Suy nghĩ (Thinking), thẻ Tool call, duyệt hành động (Approval) và câu hỏi trắc nghiệm.",
+    "Đồng bộ điều khiển Model, Thinking & Effort (Claude, Codex, DeepSeek Harness, OpenCode) cùng tính năng gửi ảnh/tệp đính kèm từ cả Web và App Remote lên Host.",
+    "Bổ sung Terminal Host trực tiếp trên cả Web và App Remote: tạo/chuyển/đóng tab PTY sống trên điện thoại host, xem output realtime và thanh phím tắt Ctrl+C/D/Z, Tab, Esc, Kill.",
+    "Đồng bộ đổi chủ đề (Theme sáng/tối/tùy chỉnh) và cỡ chữ tức thì giữa Host, Web và App Remote; bổ sung trang Agents & thanh đổi theme nhanh.",
+    "Tích hợp TrungAI Guard trong Host: watchdog nền, heartbeat remote và phục hồi kết nối sau khởi động lại."
   ],
   "is_critical": false
 }
