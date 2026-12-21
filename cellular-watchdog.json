@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "product": "cellular-watchdog",
+  "app": {
+    "versionCode": 15,
+    "versionName": "1.9.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.0/CellularWatchdog-v1.9.0-release.apk",
+    "sha256": "df9a054806b6c2ea6aa6f4a40f2f58211c129b37d6cbaaa0708647b31f1ffabb",
+    "changelog": ["Thông báo cập nhật trong app", "Kiểm tra chữ ký APK và SHA-256 trước khi cài", "Tải và đưa module ZIP vào Magisk qua root"]
+  },
+  "module": {
+    "versionCode": 15,
+    "versionName": "1.9.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.0/android-cellular-watchdog-v1.9.0.zip",
+    "sha256": "f8460635f77b47d2593d34e5379982742840c930475d24d9914a515f1313c96e",
+    "changelog": ["Hỗ trợ kênh cập nhật public"]
+  }
+}
