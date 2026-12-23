@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "versionCode": 15,
-  "zipUrl": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.0/android-cellular-watchdog-v1.9.0.zip",
+  "version": "1.9.1",
+  "versionCode": 16,
+  "zipUrl": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.1/android-cellular-watchdog-v1.9.1.zip",
   "changelog": "Cellular Watchdog public update channel; verify SHA256SUMS before installing."
 }
