@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "cellular-watchdog",
   "app": {
-    "versionCode": 21,
-    "versionName": "1.9.6",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.6/CellularWatchdog-v1.9.6-release.apk",
-    "sha256": "b17168d7d82001310e39c134ed8b850e4ff914a00de6e446e8c6d1665d268477",
+    "versionCode": 22,
+    "versionName": "1.9.7",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.7/CellularWatchdog-v1.9.7-release.apk",
+    "sha256": "84c9f3499b2b7da0be61da6de78935231ecd956573620e8c708ea34232cd2cde",
     "changelog": ["Thông báo cập nhật trong app", "Kiểm tra chữ ký APK và SHA-256 trước khi cài", "Tải và đưa module ZIP vào Magisk qua root"]
   },
   "module": {
-    "versionCode": 21,
-    "versionName": "1.9.6",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.6/android-cellular-watchdog-v1.9.6.zip",
-    "sha256": "8c5bdc7280085d3cfc6da5b5e2de1338474bc594c71601d49b0d1e402c238702",
+    "versionCode": 22,
+    "versionName": "1.9.7",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.7/android-cellular-watchdog-v1.9.7.zip",
+    "sha256": "5080f287c9fe79600f630d9d56da675058382a4a23a8ab3eec754f6a03fe1625",
     "changelog": ["Hỗ trợ kênh cập nhật public"]
   }
 }
