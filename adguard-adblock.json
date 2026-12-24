@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "adguard-adblock",
   "app": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.0.0/AdGuardAdBlock-v1.0.0-release.apk",
-    "sha256": "78c95b6b9f8888af8f126a0306f4a6f694838481d2d505240e69d3bffd565aa9",
-    "changelog": ["Bản phát hành đầu tiên tách riêng khỏi Cellular Watchdog"]
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.1.0/AdGuardAdBlock-v1.1.0-release.apk",
+    "sha256": "3861ebd0f262ecc00acbf50dc128751b030cec884301b4d14b95fa5d3337c6b0",
+    "changelog": ["1.1.0: cập nhật module trực tiếp từ app, đồng bộ trạng thái filter list từ health, validate upstream"]
   },
   "module": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.0.0/android-adguard-adblock-v1.0.0.zip",
-    "sha256": "931ec869dce2995a059a51dbe2f77500f43d95475e44e3b9320ebe812568d14d",
-    "changelog": ["Module AdGuard Ad Block độc lập"]
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.1.0/android-adguard-adblock-v1.1.0.zip",
+    "sha256": "b7d3bca0dcf43c24f548849480757905e101092f9476d88fa3c853c9b48e3951",
+    "changelog": ["Module 1.1.0: --health thêm trạng thái filter list (ON|OFF|UNKNOWN)"]
   }
 }
