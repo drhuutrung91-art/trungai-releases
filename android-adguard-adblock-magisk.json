@@ -2,6 +2,6 @@
   "version": "1.1.0",
   "versionCode": 2,
   "zipUrl": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.1.0/android-adguard-adblock-v1.1.0.zip",
-  "sha256": "0c21066bf945524c09d0b18e529eea69a2091f2c96d8064141c80865c873a08e",
+  "sha256": "48adaba0ff787d7adc0a9fadf9851acdf6fac57c9e864511200aa94bc666d556",
   "changelog": "1.1.0: firewall fail-safe, AdGuard Home lifecycle ổn định, probe health DNS 5353 thật, xác minh SHA-256 & cấu trúc ZIP module, --health thêm trạng thái ADGUARD_LIST1/LIST2 (ON|OFF|UNKNOWN), chính sách Telegram ID số & backoff HTTP 429"
 }
