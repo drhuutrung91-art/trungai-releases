@@ -5,7 +5,7 @@
     "versionCode": 2,
     "versionName": "1.1.0",
     "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.1.0/AdGuardAdBlock-v1.1.0-release.apk",
-    "sha256": "8eb1a8d05f98dab4c1d4c095eeeb8c327679f32b54f35346d29fa521f738d897",
+    "sha256": "f084e275b092b3c206f3b284516da18b6fadc4dcb6c7229eb7aa7712ef8ecf47",
     "changelog": [
       "1.1.0: cập nhật module trực tiếp từ app với xác minh SHA-256 và cấu trúc ZIP module",
       "Bổ sung UI concurrency guard, khôi phục lỗi Keystore và validate upstream",
@@ -16,7 +16,7 @@
     "versionCode": 2,
     "versionName": "1.1.0",
     "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.1.0/android-adguard-adblock-v1.1.0.zip",
-    "sha256": "f4a3bb21bf2681fb070f6827a3cd96163c522844075a3871e92a823606c249c0",
+    "sha256": "d8d5c16f97c9877607af95d4d4836d2a23cc58a21c52437231af62785e0194f2",
     "changelog": [
       "Module 1.1.0: firewall fail-safe, AdGuard Home lifecycle ổn định, probe health DNS 5353 thật",
       "--health thêm trạng thái filter list (ON|OFF|UNKNOWN)",
