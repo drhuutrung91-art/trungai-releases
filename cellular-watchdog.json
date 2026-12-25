@@ -2,17 +2,25 @@
   "schemaVersion": 1,
   "product": "cellular-watchdog",
   "app": {
-    "versionCode": 22,
-    "versionName": "1.9.7",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.7/CellularWatchdog-v1.9.7-release.apk",
-    "sha256": "84c9f3499b2b7da0be61da6de78935231ecd956573620e8c708ea34232cd2cde",
-    "changelog": ["Thông báo cập nhật trong app", "Kiểm tra chữ ký APK và SHA-256 trước khi cài", "Tải và đưa module ZIP vào Magisk qua root"]
+    "versionCode": 24,
+    "versionName": "2.0.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.0/CellularWatchdog-v2.0.0-release.apk",
+    "sha256": "c88bc1b857b74dc9760bdd4a0a84488b3d99fff18cfefb9f17302151e86535c4",
+    "changelog": [
+      "Đồng bộ App & Magisk Module v2.0.0 (versionCode 24)",
+      "Cập nhật trực tiếp APK & Module trong app (kiểm tra chữ ký cố định và SHA-256)",
+      "Kiến trúc MVVM + Room + DataStore + NetworkMonitor + ForegroundService"
+    ]
   },
   "module": {
-    "versionCode": 22,
-    "versionName": "1.9.7",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v1.9.7/android-cellular-watchdog-v1.9.7.zip",
-    "sha256": "5080f287c9fe79600f630d9d56da675058382a4a23a8ab3eec754f6a03fe1625",
-    "changelog": ["Hỗ trợ kênh cập nhật public"]
+    "versionCode": 24,
+    "versionName": "2.0.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.0/android-cellular-watchdog-v2.0.0.zip",
+    "sha256": "68199dfbc0020cdbe62443d68e084a0dd8027d409ea0b54d2bbc65b3836ceb5c",
+    "changelog": [
+      "Supervisor tự khởi động lại kèm backoff 1s→60s và --cleanup-dead-daemon",
+      "DATA_OFF_MARKER tự bật lại dữ liệu di động nếu daemon bị kill giữa chừng",
+      "Thêm customize.sh, uninstall.sh sao lưu config 0600, ghi atomic và hỗ trợ updateJson"
+    ]
   }
 }
