@@ -2,23 +2,23 @@
   "schemaVersion": 1,
   "product": "adguard-adblock",
   "app": {
-    "versionCode": 4,
-    "versionName": "1.1.2",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.1.2/AdGuardAdBlock-v1.1.2-release.apk",
-    "sha256": "124288432825140a274474699ad3bcb1fcadf72d938bd22322c7db827bc6b2f3",
+    "versionCode": 5,
+    "versionName": "1.2.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.2.0/AdGuardAdBlock-v1.2.0-release.apk",
+    "sha256": "eb3cba4f91ded31dabc84cf1324f39ba3f0db90ea2a1841e05c3c99d05c4d97e",
     "changelog": [
-      "1.1.2: cập nhật module trực tiếp từ app với xác minh SHA-256 và cấu trúc ZIP module",
+      "1.2.0: cập nhật module trực tiếp từ app với xác minh SHA-256 và cấu trúc ZIP module",
       "Bổ sung UI concurrency guard, khôi phục lỗi Keystore và validate upstream",
       "Đồng bộ trạng thái filter list từ health và chính sách Telegram ID số"
     ]
   },
   "module": {
-    "versionCode": 4,
-    "versionName": "1.1.2",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.1.2/android-adguard-adblock-v1.1.2.zip",
-    "sha256": "d206b4a3a39f99ec70c5ae34245cbbf944ccae74b43a2ebe1b23c4217c426f0a",
+    "versionCode": 5,
+    "versionName": "1.2.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguard-adblock-v1.2.0/android-adguard-adblock-v1.2.0.zip",
+    "sha256": "751ee94fafd36daf74ae888ac546a392c8bacc2c8d5b23865f5230cd0c320282",
     "changelog": [
-      "Module 1.1.2: firewall fail-safe, AdGuard Home lifecycle ổn định, probe health DNS 5353 thật",
+      "Module 1.2.0: firewall fail-safe, AdGuard Home lifecycle ổn định, probe health DNS 5353 thật",
       "--health thêm trạng thái filter list (ON|OFF|UNKNOWN)",
       "Chính sách Telegram ID số và backoff HTTP 429"
     ]
