@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
-  "versionCode": 26,
-  "zipUrl": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.2/android-cellular-watchdog-v2.0.2.zip",
-  "changelog": "Cellular Watchdog v2.0.2 (versionCode 26): Fake Battery 100% mod, reboot/bootreason/pstore diagnostics, voltage mV, low-battery alerts, /boot bot command."
+  "version": "2.0.3",
+  "versionCode": 27,
+  "zipUrl": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.3/android-cellular-watchdog-v2.0.3.zip",
+  "changelog": "Cellular Watchdog v2.0.3 (versionCode 27): đồng bộ với app v2.0.3 (sửa xác minh SHA-256 APK update, gỡ biểu đồ tốc độ mạng, thêm Adaptive Icon). Giữ nguyên Fake Battery 100%, hộp đen last-alive, bootreason/pstore và cảnh báo pin yếu."
 }
