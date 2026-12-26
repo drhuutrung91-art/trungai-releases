@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "product": "cellular-watchdog",
   "app": {
-    "versionCode": 26,
-    "versionName": "2.0.2",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.2/CellularWatchdog-v2.0.2-release.apk",
-    "sha256": "7e86b431e2c7d7e68bfd8633d93a617ef59a8773f888f8e8719b6b7db2341631",
+    "versionCode": 27,
+    "versionName": "2.0.3",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.3/CellularWatchdog-v2.0.3-release.apk",
+    "sha256": "ce0dfc4b727e10e296221454ff00dc20ece1e48f3df7a15ee90a9cc5eeee640e",
     "changelog": [
-      "Chế độ Giả lập pin đầy 100% (máy mod bỏ pin/nguồn trực tiếp, áp sớm khi boot)",
-      "Theo dõi tắt nguồn/reboot (hộp đen last-alive, bootreason, pstore ramoops, điện áp mV)",
-      "Cảnh báo pin yếu 15/10/5% (tự ẩn khi bật giả lập pin) + lệnh bot /boot, /fake_battery_on"
+      "Sửa lỗi xác minh chứng thư SHA-256 khi cập nhật APK trực tiếp trong app (băm SHA-256 đúng thay vì so chuỗi hex DER thô)",
+      "Gỡ hoàn toàn biểu đồ đo tốc độ/băng thông mạng để an tâm dùng 5G",
+      "Thêm Adaptive App Icon mới (kèm monochrome Android 13+) và icon thông báo đồng bộ"
     ]
   },
   "module": {
-    "versionCode": 26,
-    "versionName": "2.0.2",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.2/android-cellular-watchdog-v2.0.2.zip",
-    "sha256": "229c352268e3b0ceb87938556fd4ba902b8e0c6ba93b38a895eeccb2e344b670",
+    "versionCode": 27,
+    "versionName": "2.0.3",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.3/android-cellular-watchdog-v2.0.3.zip",
+    "sha256": "53910766bb2c6610488ab5a978f6a426a83880c90a38dd96f7fd2cb5de2ef76d",
     "changelog": [
-      "Fake Battery 100% sớm khi boot trong service.sh và duy trì trong watchdog.sh",
-      "Hộp đen last-alive + phân tích bootreason/pstore ramoops + báo Telegram khi reboot",
-      "Đo điện áp nguồn mV, cảnh báo pin yếu 15/10/5% và lệnh /boot, /fake_battery_on/off"
+      "Đồng bộ phiên bản v2.0.3 (code 27) cùng ứng dụng Cellular Watchdog",
+      "Giữ nguyên Fake Battery 100% sớm khi boot trong service.sh và duy trì trong watchdog.sh",
+      "Giữ nguyên hộp đen last-alive, phân tích bootreason/pstore ramoops, đo điện áp mV và cảnh báo pin yếu 15/10/5%"
     ]
   }
 }
