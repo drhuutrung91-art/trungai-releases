@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "product": "cellular-watchdog",
   "app": {
-    "versionCode": 25,
-    "versionName": "2.0.1",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.1/CellularWatchdog-v2.0.1-release.apk",
-    "sha256": "d54c40f9cfac6109957d853d7cc4819acd7635fa7f96eca6648207ade452332e",
+    "versionCode": 26,
+    "versionName": "2.0.2",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.2/CellularWatchdog-v2.0.2-release.apk",
+    "sha256": "7e86b431e2c7d7e68bfd8633d93a617ef59a8773f888f8e8719b6b7db2341631",
     "changelog": [
-      "Tự động bắt crash & lỗi app gửi qua Telegram (che token, chống spam 5 phút)",
-      "Nút gửi file chẩn đoán .txt (gộp lỗi app + watchdog.log + daemon-stderr.log + --health)",
-      "Lệnh bot /errors và /log + cảnh báo stderr khi daemon module thoát bất thường"
+      "Chế độ Giả lập pin đầy 100% (máy mod bỏ pin/nguồn trực tiếp, áp sớm khi boot)",
+      "Theo dõi tắt nguồn/reboot (hộp đen last-alive, bootreason, pstore ramoops, điện áp mV)",
+      "Cảnh báo pin yếu 15/10/5% (tự ẩn khi bật giả lập pin) + lệnh bot /boot, /fake_battery_on"
     ]
   },
   "module": {
-    "versionCode": 25,
-    "versionName": "2.0.1",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.1/android-cellular-watchdog-v2.0.1.zip",
-    "sha256": "5c99650efcde3daaa2caa302b0cde5805c8d80b6bcf16969779bce15f4a7c42f",
+    "versionCode": 26,
+    "versionName": "2.0.2",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.2/android-cellular-watchdog-v2.0.2.zip",
+    "sha256": "229c352268e3b0ceb87938556fd4ba902b8e0c6ba93b38a895eeccb2e344b670",
     "changelog": [
-      "Ghi stderr vào daemon-stderr.log (giới hạn 200 dòng) và tự báo lỗi daemon qua Telegram",
-      "Thêm lệnh bot Telegram /errors và /log (tự che Bot token)",
-      "Giữ đầy đủ supervisor backoff, DATA_OFF_MARKER, customize/uninstall và updateJson"
+      "Fake Battery 100% sớm khi boot trong service.sh và duy trì trong watchdog.sh",
+      "Hộp đen last-alive + phân tích bootreason/pstore ramoops + báo Telegram khi reboot",
+      "Đo điện áp nguồn mV, cảnh báo pin yếu 15/10/5% và lệnh /boot, /fake_battery_on/off"
     ]
   }
 }
