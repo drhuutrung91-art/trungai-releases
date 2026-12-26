@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "versionCode": 25,
-  "zipUrl": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.1/android-cellular-watchdog-v2.0.1.zip",
-  "changelog": "Cellular Watchdog v2.0.1 (versionCode 25): daemon-stderr.log alerts, /errors & /log bot commands, redacted crash reporting."
+  "version": "2.0.2",
+  "versionCode": 26,
+  "zipUrl": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.2/android-cellular-watchdog-v2.0.2.zip",
+  "changelog": "Cellular Watchdog v2.0.2 (versionCode 26): Fake Battery 100% mod, reboot/bootreason/pstore diagnostics, voltage mV, low-battery alerts, /boot bot command."
 }
