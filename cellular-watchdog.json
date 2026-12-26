@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "product": "cellular-watchdog",
   "app": {
-    "versionCode": 24,
-    "versionName": "2.0.0",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.0/CellularWatchdog-v2.0.0-release.apk",
-    "sha256": "c88bc1b857b74dc9760bdd4a0a84488b3d99fff18cfefb9f17302151e86535c4",
+    "versionCode": 25,
+    "versionName": "2.0.1",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.1/CellularWatchdog-v2.0.1-release.apk",
+    "sha256": "d54c40f9cfac6109957d853d7cc4819acd7635fa7f96eca6648207ade452332e",
     "changelog": [
-      "Đồng bộ App & Magisk Module v2.0.0 (versionCode 24)",
-      "Cập nhật trực tiếp APK & Module trong app (kiểm tra chữ ký cố định và SHA-256)",
-      "Kiến trúc MVVM + Room + DataStore + NetworkMonitor + ForegroundService"
+      "Tự động bắt crash & lỗi app gửi qua Telegram (che token, chống spam 5 phút)",
+      "Nút gửi file chẩn đoán .txt (gộp lỗi app + watchdog.log + daemon-stderr.log + --health)",
+      "Lệnh bot /errors và /log + cảnh báo stderr khi daemon module thoát bất thường"
     ]
   },
   "module": {
-    "versionCode": 24,
-    "versionName": "2.0.0",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.0/android-cellular-watchdog-v2.0.0.zip",
-    "sha256": "68199dfbc0020cdbe62443d68e084a0dd8027d409ea0b54d2bbc65b3836ceb5c",
+    "versionCode": 25,
+    "versionName": "2.0.1",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.1/android-cellular-watchdog-v2.0.1.zip",
+    "sha256": "5c99650efcde3daaa2caa302b0cde5805c8d80b6bcf16969779bce15f4a7c42f",
     "changelog": [
-      "Supervisor tự khởi động lại kèm backoff 1s→60s và --cleanup-dead-daemon",
-      "DATA_OFF_MARKER tự bật lại dữ liệu di động nếu daemon bị kill giữa chừng",
-      "Thêm customize.sh, uninstall.sh sao lưu config 0600, ghi atomic và hỗ trợ updateJson"
+      "Ghi stderr vào daemon-stderr.log (giới hạn 200 dòng) và tự báo lỗi daemon qua Telegram",
+      "Thêm lệnh bot Telegram /errors và /log (tự che Bot token)",
+      "Giữ đầy đủ supervisor backoff, DATA_OFF_MARKER, customize/uninstall và updateJson"
     ]
   }
 }
