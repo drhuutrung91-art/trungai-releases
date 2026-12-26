@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "product": "cellular-watchdog",
   "app": {
-    "versionCode": 27,
-    "versionName": "2.0.3",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.3/CellularWatchdog-v2.0.3-release.apk",
-    "sha256": "ce0dfc4b727e10e296221454ff00dc20ece1e48f3df7a15ee90a9cc5eeee640e",
+    "versionCode": 28,
+    "versionName": "2.1.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.1.0/CellularWatchdog-v2.1.0-release.apk",
+    "sha256": "8ad38590b4cf55b3f3bfe0fd0865fd9314aa8f77c04d5c4a71096bb708f06973",
     "changelog": [
-      "Sửa lỗi xác minh chứng thư SHA-256 khi cập nhật APK trực tiếp trong app (băm SHA-256 đúng thay vì so chuỗi hex DER thô)",
-      "Gỡ hoàn toàn biểu đồ đo tốc độ/băng thông mạng để an tâm dùng 5G",
-      "Thêm Adaptive App Icon mới (kèm monochrome Android 13+) và icon thông báo đồng bộ"
+      "Thêm tab Pin mới (4 tab): theo dõi dòng sạc/xả (mA, W), điện áp, nhiệt độ và tốc độ %/giờ realtime",
+      "3 biểu đồ tương tác (1h/6h/24h/3d/5d/7d) có kéo xem giá trị: dòng sạc/xả, nhiệt độ và % pin",
+      "Lịch sử phiên sạc/xả (lọc Tất cả/Sạc/Xả), công tắc đảo dấu dòng (+/-) và báo chờ reboot khi cập nhật module"
     ]
   },
   "module": {
-    "versionCode": 27,
-    "versionName": "2.0.3",
-    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.0.3/android-cellular-watchdog-v2.0.3.zip",
-    "sha256": "53910766bb2c6610488ab5a978f6a426a83880c90a38dd96f7fd2cb5de2ef76d",
+    "versionCode": 28,
+    "versionName": "2.1.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/cellular-watchdog-v2.1.0/android-cellular-watchdog-v2.1.0.zip",
+    "sha256": "545da4e0319c813bb09f93d87cf01db009030a0f6c2d306c977bee27e0ba20bd",
     "changelog": [
-      "Đồng bộ phiên bản v2.0.3 (code 27) cùng ứng dụng Cellular Watchdog",
-      "Giữ nguyên Fake Battery 100% sớm khi boot trong service.sh và duy trì trong watchdog.sh",
-      "Giữ nguyên hộp đen last-alive, phân tích bootreason/pstore ramoops, đo điện áp mV và cảnh báo pin yếu 15/10/5%"
+      "Ghi lịch sử pin 24/7 mỗi 60s vào battery-history.csv (7 ngày / 10.500 mẫu) kèm dòng sạc/xả mA, công suất mW, nguồn sạc",
+      "Thêm --battery-history đồng bộ tăng dần sang app và lệnh bot Telegram /battery",
+      "Sửa cảnh báo mksh khi file telegram-last-error chưa tồn tại"
     ]
   }
 }
