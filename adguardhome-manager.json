@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "product": "adguardhome-manager",
+  "app": {
+    "versionCode": 5,
+    "versionName": "1.3.0",
+    "url": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguardhome-manager-v1.3.0/AdGuardHomeManager_v1.3.0.apk",
+    "sha256": "01c16da32770622a7b7b5610211a955c109915a723a8b7ee574683dd7d3f5814",
+    "changelog": [
+      "Cập nhật APK trực tiếp trong app (OTA) qua feed công khai trungai-releases",
+      "Xác minh 3 lớp: HTTPS GitHub allowlist, SHA-256 và chứng thư ký cố định",
+      "Tự cài ngầm qua Root (pm install -r + tự mở lại app) hoặc fallback cài qua Android",
+      "Thêm lệnh bot Telegram /appupdate và /appupdate install"
+    ]
+  },
+  "module": {
+    "versionCode": 66,
+    "versionName": "1.3.0",
+    "url_arm64": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguardhome-manager-v1.3.0/AdGuardHomeForRoot_arm64.zip",
+    "sha256_arm64": "50dccde967d36a882fe117b0fec2910520ba3781c7c8d779e8f3f2bf89a6059e",
+    "url_armv7": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguardhome-manager-v1.3.0/AdGuardHomeForRoot_armv7.zip",
+    "sha256_armv7": "42de3dae84057a810b1b09fbd7dfd612518b66f5b70093aa7446c3bdad500ef3",
+    "changelog": [
+      "Đồng bộ module v1.3.0 (versionCode 66) & chuyển updateJson sang trungai-releases",
+      "Thêm lệnh agh-bridge.sh install-apk phục vụ tự cập nhật APK ngầm qua Root"
+    ]
+  }
+}
