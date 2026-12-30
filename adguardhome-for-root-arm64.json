@@ -1,0 +1,7 @@
+{
+  "version": "1.3.0",
+  "versionCode": 66,
+  "zipUrl": "https://github.com/drhuutrung91-art/trungai-releases/releases/download/adguardhome-manager-v1.3.0/AdGuardHomeForRoot_arm64.zip",
+  "sha256": "50dccde967d36a882fe117b0fec2910520ba3781c7c8d779e8f3f2bf89a6059e",
+  "changelog": "https://raw.githubusercontent.com/drhuutrung91-art/trungai-releases/main/adguardhome-manager.json"
+}
